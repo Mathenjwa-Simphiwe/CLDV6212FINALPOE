@@ -1,0 +1,774 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\services\\azurestorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\services\\azurestorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\views\\admin\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\views\\admin\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\services\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\services\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\services\\orderbridgeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\services\\orderbridgeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\services\\iorderbridgeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\services\\iorderbridgeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\services\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\services\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\services\\iazurestorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\services\\iazurestorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\viewmodels\\ordercreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\viewmodels\\ordercreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\models\\adminmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\models\\adminmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\models\\cartmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\models\\cartmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\models\\authmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\models\\authmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\views\\cart\\orderconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\views\\cart\\orderconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB409C92-1B1B-4C0F-AC22-97E3D52F6E93}|ABCFunctions\\ABCFunctions.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcfunctions\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FB409C92-1B1B-4C0F-AC22-97E3D52F6E93}|ABCFunctions\\ABCFunctions.csproj|solutionrelative:abcfunctions\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\abcretailers2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\abcretailers2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\views\\customer\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\views\\customer\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|c:\\users\\lab_services_student\\documents\\github\\abcretailers2\\abcretailers2\\controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93799EF-4AF1-44A2-886F-F31EE0756416}|ABCRetailers2\\ABCRetailers2.csproj|solutionrelative:abcretailers2\\controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 27,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ABCRetailers2.csproj",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\ABCRetailers2.csproj",
+              "RelativeDocumentMoniker": "ABCRetailers2\\ABCRetailers2.csproj",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\ABCRetailers2.csproj",
+              "RelativeToolTip": "ABCRetailers2\\ABCRetailers2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-05T17:49:35.29Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CheckoutController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Controllers\\CheckoutController.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Controllers\\CheckoutController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Controllers\\CheckoutController.cs",
+              "RelativeToolTip": "ABCRetailers2\\Controllers\\CheckoutController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T14:07:59.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "ABCRetailers2\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T11:13:20.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ICartService.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Services\\ICartService.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Services\\ICartService.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Services\\ICartService.cs",
+              "RelativeToolTip": "ABCRetailers2\\Services\\ICartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:59:18.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IOrderBridgeService.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Services\\IOrderBridgeService.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Services\\IOrderBridgeService.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Services\\IOrderBridgeService.cs",
+              "RelativeToolTip": "ABCRetailers2\\Services\\IOrderBridgeService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:55:18.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Services\\AdminService.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Services\\AdminService.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Services\\AdminService.cs",
+              "RelativeToolTip": "ABCRetailers2\\Services\\AdminService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:52:25.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IAdminService.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Services\\IAdminService.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Services\\IAdminService.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Services\\IAdminService.cs",
+              "RelativeToolTip": "ABCRetailers2\\Services\\IAdminService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:51:45.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Services\\IAuthService.cs",
+              "RelativeToolTip": "ABCRetailers2\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:47:51.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "ABCRetailers2\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:34:16.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IAzureStorageService.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Services\\IAzureStorageService.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Services\\IAzureStorageService.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Services\\IAzureStorageService.cs",
+              "RelativeToolTip": "ABCRetailers2\\Services\\IAzureStorageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:32:58.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OrderCreateViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\ViewModels\\OrderCreateViewModel.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\ViewModels\\OrderCreateViewModel.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\ViewModels\\OrderCreateViewModel.cs",
+              "RelativeToolTip": "ABCRetailers2\\ViewModels\\OrderCreateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:31:42.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\ViewModels\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\ViewModels\\HomeViewModel.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\ViewModels\\HomeViewModel.cs",
+              "RelativeToolTip": "ABCRetailers2\\ViewModels\\HomeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:31:03.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Models\\Customer.cs",
+              "RelativeToolTip": "ABCRetailers2\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T13:13:19.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "ABCRetailers2\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T12:23:37.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ABCRetailers2\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T12:23:33.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Users.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Admin\\Users.cshtml",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Views\\Admin\\Users.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Admin\\Users.cshtml",
+              "RelativeToolTip": "ABCRetailers2\\Views\\Admin\\Users.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T16:54:03.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Admin\\OrderDetails.cshtml",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Views\\Admin\\OrderDetails.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Admin\\OrderDetails.cshtml",
+              "RelativeToolTip": "ABCRetailers2\\Views\\Admin\\OrderDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T16:53:30.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Admin\\Orders.cshtml",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Views\\Admin\\Orders.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Admin\\Orders.cshtml",
+              "RelativeToolTip": "ABCRetailers2\\Views\\Admin\\Orders.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T16:52:55.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "ABCRetailers2\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAAwKUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T16:50:03.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AdminModel.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Models\\AdminModel.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Models\\AdminModel.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Models\\AdminModel.cs",
+              "RelativeToolTip": "ABCRetailers2\\Models\\AdminModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T16:46:02.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "ABCRetailers2\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T16:43:21.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "ABCRetailers2\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T16:42:40.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Controllers\\CartController.cs",
+              "RelativeToolTip": "ABCRetailers2\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwDkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T16:42:07.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ABCRetailers2\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAIA3wFAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T16:40:57.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "ABCRetailers2\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T16:22:36.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ABCRetailers2\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T16:21:05.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "OrderConfirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Cart\\OrderConfirmation.cshtml",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Views\\Cart\\OrderConfirmation.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Cart\\OrderConfirmation.cshtml",
+              "RelativeToolTip": "ABCRetailers2\\Views\\Cart\\OrderConfirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T16:20:09.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "ABCRetailers2\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T16:17:04.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Views\\Auth\\Register.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Auth\\Register.cshtml",
+              "RelativeToolTip": "ABCRetailers2\\Views\\Auth\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswB8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T16:15:25.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "ABCRetailers2\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T16:14:35.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Program.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Program.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Program.cs",
+              "RelativeToolTip": "ABCRetailers2\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T16:00:43.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OrderBridgeService.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Services\\OrderBridgeService.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Services\\OrderBridgeService.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Services\\OrderBridgeService.cs",
+              "RelativeToolTip": "ABCRetailers2\\Services\\OrderBridgeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T15:59:35.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Services\\CartService.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Services\\CartService.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Services\\CartService.cs",
+              "RelativeToolTip": "ABCRetailers2\\Services\\CartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T15:58:40.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Services\\AuthService.cs",
+              "RelativeToolTip": "ABCRetailers2\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwEkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T15:56:13.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CartModels.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Models\\CartModels.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Models\\CartModels.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Models\\CartModels.cs",
+              "RelativeToolTip": "ABCRetailers2\\Models\\CartModels.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T13:22:26.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AuthModels.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Models\\AuthModels.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Models\\AuthModels.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Models\\AuthModels.cs",
+              "RelativeToolTip": "ABCRetailers2\\Models\\AuthModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T13:21:14.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AzureStorageService.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Services\\AzureStorageService.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Services\\AzureStorageService.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Services\\AzureStorageService.cs",
+              "RelativeToolTip": "ABCRetailers2\\Services\\AzureStorageService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA0wLwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T12:08:29.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\appsettings.json",
+              "RelativeDocumentMoniker": "ABCRetailers2\\appsettings.json",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\appsettings.json",
+              "RelativeToolTip": "ABCRetailers2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-12T12:07:17.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "local.settings.json",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCFunctions\\local.settings.json",
+              "RelativeDocumentMoniker": "ABCFunctions\\local.settings.json",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCFunctions\\local.settings.json",
+              "RelativeToolTip": "ABCFunctions\\local.settings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAADfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-12T12:03:12.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Views\\Order\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "ABCRetailers2\\Views\\Order\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T20:54:32.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Order\\Create.cshtml",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Views\\Order\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Order\\Create.cshtml",
+              "RelativeToolTip": "ABCRetailers2\\Views\\Order\\Create.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowDUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T20:54:31.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "ABCRetailers2\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T21:07:11.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Customer\\Create.cshtml",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Views\\Customer\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Views\\Customer\\Create.cshtml",
+              "RelativeToolTip": "ABCRetailers2\\Views\\Customer\\Create.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAwDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T21:00:52.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Models\\Order.cs",
+              "RelativeToolTip": "ABCRetailers2\\Models\\Order.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA3wCQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T17:49:10.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "UploadController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Controllers\\UploadController.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Controllers\\UploadController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Controllers\\UploadController.cs",
+              "RelativeToolTip": "ABCRetailers2\\Controllers\\UploadController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADgvwcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T17:47:56.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ABCRetailers2\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T17:47:34.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ABCRetailers2\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\ABCRetailers2\\ABCRetailers2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ABCRetailers2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T20:40:49.864Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

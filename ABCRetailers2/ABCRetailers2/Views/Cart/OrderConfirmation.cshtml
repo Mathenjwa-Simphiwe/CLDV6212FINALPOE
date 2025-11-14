@@ -1,0 +1,14 @@
+﻿@model string
+
+<h2>Order Confirmation</h2>
+
+<div class="alert alert-success">
+    <h4>Thank you for your order!</h4>
+    <p>Your order has been placed successfully.</p>
+    <p><strong>Order ID:</strong> @Model</p>
+</div>
+
+<div class="mt-3">
+    <a href="@Url.Action("Index", "Home")" class="btn btn-primary">Continue Shopping</a>
+    <a href="@Url.Action("Index", "Cart")" class="btn btn-secondary">View Cart</a>
+</div>
